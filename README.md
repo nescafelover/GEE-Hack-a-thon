@@ -33,12 +33,12 @@ _Use this document as a template to fill in as you progress through the challeng
 
 # Title
 
-_*Add here.*_
+Forest cover change in Kurger National Park
 
 
 # Authors
 
-_*Add here.*_
+Amelia & Signe
 
 
 # Research question
@@ -48,7 +48,7 @@ __How much forest cover loss and gain has occurred in your protected area?__
 # Introduction
 
 _*Introduce the reader to your park and research questions that you are testing during this challenge in 200 words or fewer. You can include a few references if you would like.*_
-
+The Kruger National Park is a park in South Africa. It covers an area of almost 20,000 km^2 and is the second largest park in the country.
 
 # Workflow
 
